@@ -8,6 +8,8 @@ using the World Bank's Enterprise Surveys (WBES) panel data for Mexico.
 **Research question:** How has Mexico's business environment evolved for firms between
 2010 and 2023, and does it explain which firms grew and which didn't?
 
+View full analysis report: https://db3254.github.io/wbes-mexico-2010-2023/analysis_unweighted.html
+
 ## Status
 
 - ✅ **Unweighted analysis** (`R/01_unweighted_analysis.R`) — complete
