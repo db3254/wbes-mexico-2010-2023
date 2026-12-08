@@ -1,0 +1,19 @@
+# Raw data (obtained separately -- see data/raw/README.md)
+data/raw/*
+!data/raw/README.md
+
+# R session / RStudio artifacts
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# renv (if used for package management)
+renv/library/
+renv/local/
+renv/staging/
+
+# OS cruft
+.DS_Store
+Thumbs.db
