@@ -28,7 +28,7 @@ library(labelled)
 #Cannot do the standard read_dta because I get an error when creating the codebook using look_for
 
 # Codebook
-wbesmex <- read_dta("C:/Users/david/OneDrive/Documents/Work/WBES analysis/Mexico/Mexico _2010_2023_.dta", encoding = "windows-1252")
+wbesmex <- read_dta(".../Mexico _2010_2023_.dta", encoding = "windows-1252")
 #above is to make the codebook work. It tells R to read the apostrophes in a certain way...
 wbesmex_cb <- look_for(wbesmex)
 view(wbesmex_cb)
