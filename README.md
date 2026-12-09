@@ -1,4 +1,4 @@
-# Mexico WBES 2010–2023: Business Obstacles & Firm Performance
+# Mexico WBES 2010/2023: Business Obstacles & Firm Performance
 
 A data analysis project examining how Mexican firms' perceptions of business-environment
 obstacles — crime, corruption, informality, finance, regulation — evolved between 2010 and
@@ -9,7 +9,7 @@ using the World Bank's Enterprise Surveys (WBES) panel data for Mexico.
 2010 and 2023, and does it explain which firms grew and which didn't?
 
 View full analysis report: https://db3254.github.io/wbes-mexico-2010-2023/analysis_unweighted.html
-
+(Work in progress)
 ## Status
 
 - ✅ **Unweighted analysis** (`R/01_unweighted_analysis.R`) — complete
