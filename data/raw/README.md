@@ -1,7 +1,7 @@
 # Raw data
 
 This folder is where the raw Mexico World Bank Enterprise Surveys (WBES) panel file goes.
-It is **not tracked in this repository** (see `.gitignore`) — the file itself needs to be
+It is **not tracked in this repository** as the file itself needs to be
 obtained directly from the WB Enterprise Surveys website.
 
 ## How to get the file
